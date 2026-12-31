@@ -1,16 +1,31 @@
-## Hi there 👋
+## ¡Hola! Soy Cesar Veliz 
 
-<!--
-**velizcesar-dev/velizcesar-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy desarrollador de software enfocado en el desarrollo de sistemas web, aplicaciones y soluciones tecnológicas.
 
-Here are some ideas to get you started:
+## 👨‍💻 Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Desarrollador Backend / Full Stack.
+- 🚀 Experiencia desarrollando sistemas con Laravel y PHP.
+- 🗄️ Trabajo con bases de datos MySQL y SQL.
+- 🔌 Desarrollo e integración de APIs.
+- 📱 Desarrollo de aplicaciones móviles con Android Studio.
+- 📚 Actualmente estudio Ingeniería de Sistemas.
+
+## 🛠️ Tecnologías
+
+- **Backend:** PHP, Laravel.
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap.
+- **Base de datos:** MySQL, SQL.
+- **Herramientas:** Git, GitHub, WordPress, Power Apps.
+
+## 🎯 Actualmente
+
+- Mejorando mis conocimientos en arquitectura de software.
+- Desarrollando proyectos personales para fortalecer mis habilidades.
+- Aprendiendo nuevas tecnologías y buenas prácticas de programación.
+
+## 📫 Contacto
+
+- LinkedIn: https://www.linkedin.com/in/cesar-veliz-software/
+- Email: velizcesarc@gmail.com
+  
